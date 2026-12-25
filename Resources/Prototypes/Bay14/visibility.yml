@@ -1,0 +1,18 @@
+- type: gamePreset
+  id: Bay14Visibility
+  name: bay14-visibility-title
+  description: bay14-visibility-description
+  showInVote: false
+  rules:
+  - Bay14Bench
+
+- type: entity
+  id: Bay14Bench
+  parent: BaseGameRule
+  components:
+  - type: Bay14Bench
+    upper: /Maps/Bay14/upper.yml
+    lower: /Maps/Bay14/lower.yml
+    anchor: 3.5,3.5
+    upperSpawn: 3.5,2.5
+    lowerSpawn: 3.5,3.5

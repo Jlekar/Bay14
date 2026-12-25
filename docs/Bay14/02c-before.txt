@@ -1,0 +1,17 @@
+﻿?? Content.Client/Bay14/DeckViewSystem.cs
+?? Content.Server/Bay14/Bay14BenchSystem.cs
+?? Content.Shared/Bay14/DeckViewEvent.cs
+?? Resources/Locale/en-US/bay14/visibility.ftl
+?? Resources/Maps/Bay14/lower.yml
+?? Resources/Maps/Bay14/upper.yml
+?? Resources/Prototypes/Bay14/visibility.yml
+?? docs/Bay14/02a-closed.png
+?? docs/Bay14/02a-crate.png
+?? docs/Bay14/02a-player.png
+?? docs/Bay14/02b-left.png
+?? docs/Bay14/02b-normal.png
+?? docs/Bay14/02b-right.png
+?? docs/Bay14/02b-zoom.png
+?? docs/Bay14/multiz-02a-visibility-experiment.md
+?? docs/Bay14/multiz-02b-secure-visibility.md
+?? docs/Bay14/multiz-architecture.md

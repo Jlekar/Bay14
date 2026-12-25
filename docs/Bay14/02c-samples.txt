@@ -1,0 +1,14 @@
+[INFO] system.deck_view: Bay14 wire upper=2 center=<3.5, 3.5> rev=1 floor=False person=0 crate=0
+[INFO] system.deck_view: Bay14 wire upper=2 center=<3.5, 3.5> rev=2 floor=True person=0 crate=529
+[INFO] system.deck_view: Bay14 wire upper=2 center=<3.5, 3.5> rev=148 floor=True person=0 crate=529
+[INFO] system.deck_view: Bay14 wire upper=2 center=<3.5, 3.5> rev=195 floor=True person=0 crate=529
+[INFO] system.deck_view: Bay14 wire upper=2 center=<3.5, 3.5> rev=217 floor=True person=0 crate=529
+[INFO] system.deck_view: Bay14 wire upper=2 center=<3.5, 3.5> rev=218 floor=True person=0 crate=539
+[INFO] system.deck_view: Bay14 wire upper=2 center=<3.5, 3.5> rev=269 floor=True person=0 crate=0
+[INFO] system.deck_view: Bay14 wire upper=2 center=<3.5, 3.5> rev=493 floor=True person=529 crate=0
+[INFO] system.deck_view: Bay14 wire upper=2 center=<3.5, 3.5> rev=597 floor=True person=0 crate=0
+[INFO] system.deck_view: Bay14 wire upper=2 center=<3.5, 3.5> rev=645 floor=True person=529 crate=0
+[INFO] system.deck_view: Bay14 wire upper=2 center=<3.5, 3.5> rev=691 floor=False person=0 crate=0
+[INFO] system.deck_view: Bay14 wire upper=2 center=<3.5, 3.5> rev=692 floor=True person=529 crate=0
+[INFO] system.deck_view: Bay14 wire upper=2 center=<3.5, 3.5> rev=744 floor=False person=0 crate=0
+[INFO] system.deck_view: Bay14 wire upper=2 center=<3.5, 3.5> rev=745 floor=True person=529 crate=0
